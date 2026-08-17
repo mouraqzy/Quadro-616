@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QUADRO 616 — O estado atual do Universo Marvel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="halftone-overlay" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#topo" class="nav__logo">QUADRO<span>616</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#fase">A Fase</a>
+      <a href="#noticias">Notícias</a>
+      <a href="#eventos">Próximos Eventos</a>
+      <a href="#fonte">Fonte</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <div class="hero__burst" aria-hidden="true"></div>
+  <p class="eyebrow">Painel 01 — Situação atual</p>
+  <h1 class="hero__title">A SAGA DO<br>MULTIVERSO<br>ESTÁ CHEGANDO<br>AO FIM</h1>
+  <p class="hero__sub">A Marvel está encerrando a Fase 6 e a Saga do Multiverso. Menos filmes, mais impacto — e tudo converge para dois eventos: <strong>Doomsday</strong> e <strong>Secret Wars</strong>.</p>
+
+  <div class="countdown" id="countdown" aria-live="polite">
+    <p class="countdown__label">Contagem regressiva — Avengers: Doomsday nos cinemas</p>
+    <div class="countdown__grid">
+      <div class="countdown__unit"><span id="cd-days">00</span><small>dias</small></div>
+      <div class="countdown__unit"><span id="cd-hours">00</span><small>horas</small></div>
+      <div class="countdown__unit"><span id="cd-min">00</span><small>min</small></div>
+      <div class="countdown__unit"><span id="cd-sec">00</span><small>seg</small></div>
+    </div>
+  </div>
+
+  <a href="#noticias" class="btn btn--primary">Ver últimas notícias ↓</a>
+</section>
+
+<!-- A FASE -->
+<section class="section" id="fase">
+  <div class="panel-tag panel-tag--yellow">Painel 02</div>
+  <h2 class="section__title">Onde a Marvel está agora: <span>Fase 6</span></h2>
+
+  <div class="fase-grid">
+    <article class="fase-card">
+      <h3>Menos filmes, mais peso</h3>
+      <p>A Fase 6 é a mais enxuta do MCU: poucos títulos numerados, mas todos apontando para o mesmo lugar. Depois de <em>Guerreiros Fantásticos</em> (Fantastic Four: First Steps), o próximo grande marco nos cinemas só chega em <strong>18 de dezembro de 2026</strong>, com <strong>Avengers: Doomsday</strong> — um hiato raro na história recente da franquia.</p>
+    </article>
+    <article class="fase-card">
+      <h3>Doctor Doom assume o centro</h3>
+      <p>Robert Downey Jr. volta ao universo, agora como Victor von Doom, com os irmãos Russo (de <em>Guerra Infinita</em> e <em>Ultimato</em>) na direção. O elenco reúne heróis de gerações diferentes do MCU, incluindo os X-Men da era Fox, confirmados durante a D23 2026.</p>
+    </article>
+    <article class="fase-card">
+      <h3>O fim da Saga do Multiverso</h3>
+      <p><strong>Avengers: Secret Wars</strong>, previsto para <strong>17 de dezembro de 2027</strong>, encerra o arco iniciado ainda na Fase 4. Assim como em Guerra Infinita/Ultimato, não há filmes do MCU programados entre os dois eventos — tudo o que vier no streaming e nos quadrinhos até lá importa.</p>
+    </article>
+    <article class="fase-card">
+      <h3>Streaming e quadrinhos seguem o ritmo</h3>
+      <p>Séries como <em>VisionQuest</em> (fechando a trilogia WandaVision) e <em>X-Men '97</em> mantêm o universo em movimento entre um evento e outro, enquanto os quadrinhos — com crossovers como <em>Avengers: Armageddon</em> — continuam expandindo o que está por vir nas telas.</p>
+    </article>
+  </div>
+</section>
+
+<!-- NOTÍCIAS -->
+<section class="section section--dark" id="noticias">
+  <div class="panel-tag panel-tag--red">Painel 03</div>
+  <h2 class="section__title section__title--light">Últimas <span>notícias</span></h2>
+  <p class="section__desc">Direto da fonte oficial — atualizações reais de marvel.com/articles.</p>
+
+  <div class="filters" id="filters">
+    <button class="filter-btn is-active" data-filter="all">Tudo</button>
+    <button class="filter-btn" data-filter="filmes">Filmes</button>
+    <button class="filter-btn" data-filter="series">Séries</button>
+    <button class="filter-btn" data-filter="quadrinhos">Quadrinhos</button>
+    <button class="filter-btn" data-filter="eventos">Eventos ao vivo</button>
+  </div>
+
+  <div class="news-grid" id="newsGrid"></div>
+</section>
+
+<!-- PRÓXIMOS EVENTOS -->
+<section class="section" id="eventos">
+  <div class="panel-tag panel-tag--blue">Painel 04</div>
+  <h2 class="section__title">Próximos <span>eventos</span></h2>
+  <p class="section__desc">A linha do tempo confirmada para o que resta da Saga do Multiverso — e o que já se sabe do que vem depois.</p>
+
+  <ol class="timeline" id="timeline"></ol>
+</section>
+
+<!-- FONTE / FOOTER -->
+<footer class="footer" id="fonte">
+  <div class="footer__inner">
+    <p class="footer__logo">QUADRO<span>616</span></p>
+    <p class="footer__text">Site-tributo de fãs, feito com HTML, CSS e JavaScript. Todas as notícias e datas foram apuradas a partir do site oficial <a href="https://www.marvel.com/articles" target="_blank" rel="noopener">marvel.com/articles</a>. Marvel, seus personagens e logotipos são marcas registradas da Marvel Entertainment / Disney — este projeto não tem qualquer vínculo oficial.</p>
+    <p class="footer__meta">Atualizado em agosto de 2026 · Feito para praticar front-end</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
